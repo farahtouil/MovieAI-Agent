@@ -1,0 +1,12 @@
+langchain
+langchain-groq
+langchain-chroma
+langchain-huggingface
+langchain-core
+pandas
+gradio
+python-dotenv
+requests
+sentence-transformers
+langchain-text-splitters
+langgraph
